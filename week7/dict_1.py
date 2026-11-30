@@ -3,3 +3,6 @@ print(student.keys())
 student["Adress"]="12 street"
 print(student)
 print(student.keys())
+student["Age"]="12"
+print(student)
+print(student.keys())
